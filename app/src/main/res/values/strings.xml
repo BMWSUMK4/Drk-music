@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Levyra</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_mix_lab">Mix Lab</string>
+    <string name="settings_title">Settings</string>
+    <string name="equalizer_title">Equalizer &amp; DSP</string>
+    <string name="queue_title">Up Next</string>
+    <string name="lyrics_title">Lyrics</string>
+    <string name="radio_title">Live Radio</string>
+    <string name="song_finder_title">Song Recognition</string>
+    <string name="import_local_audio">Import Audio Files</string>
+    <string name="scan_device_music">Scan Device Library</string>
+    <string name="create_playlist">New Playlist</string>
+    <string name="privacy_badge">100% Private · Local-First · Zero Account</string>
+    <string name="no_lyrics_found">No synchronized lyrics found for this track.</string>
+    <string name="empty_library_title">Your Unified Library</string>
+    <string name="empty_library_desc">Import local audio files, scan your device music, or save tracks from Explore — they live side by side in the same queue and playlists.</string>
+</resources>

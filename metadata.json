@@ -1,0 +1,6 @@
+{
+  "name": "Levyra",
+  "description": "Privacy-first unified music player combining local audio, online streaming, live global radio, synchronized lyrics, 10-band equalizer with AutoEQ profiles, interactive vinyl turntable deck, and listening insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
